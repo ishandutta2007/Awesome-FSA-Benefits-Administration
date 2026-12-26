@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gusto Flexible Spending Accounts (FSA)](https://gusto.com)**  
-
-  All-in-one HR, payroll, and benefits platform offering integrated Healthcare and Dependent Care FSAs with automatic payroll deductions, employee debit cards, and tax filing sync.
-
-
-
-- **[WEX Health](https://wexinc.com)**  
-
-  Enterprise consumer-directed healthcare and benefits administration cloud powering Healthcare FSAs, Dependent Care FSAs, HSAs, HRAs, COBRA, and commuter accounts for employers and TPAs.
-
-
-
-- **[HealthEquity](https://healthequity.com)**  
-
-  Industry-leading consumer-directed benefits custodian and administrator managing Healthcare FSAs, Limited-Purpose FSAs, Dependent Care FSAs, HSAs, and automated substantiation workflows.
-
-
-
-- **[Lively](https://livelyme.com)**  
-
-  Modern, user-centric FSA, HSA, HRA, and Lifestyle Spending Account platform offering streamlined mobile receipt substantiation, automated payroll sync, and transparent employer reporting.
-
-
-
-- **[Forma](https://joinforma.com)**  
-
-  Flexible employee benefits platform uniting pre-tax Healthcare/Dependent Care FSAs, HSAs, and commuter accounts with customizable post-tax Lifestyle Spending Accounts (LSAs).
-
-
-
-- **[Benepass](https://getbenepass.com)**  
-
-  Card-first benefits platform combining pre-tax FSA, HSA, and commuter balances alongside post-tax perks on a single smart Visa card with automated merchant-category (IIAS/MCC) controls.
-
-
-
-- **[Flores & Associates](https://flores247.com)**  
-
-  Dedicated Third-Party Administrator (TPA) specializing in Section 125 Flexible Spending Accounts, HRAs, HSAs, COBRA administration, and compliant reimbursement processing.
-
-
-
-- **[TASC (Total Administrative Services Corporation)](https://tasconline.com)**  
-
-  Full-service employee benefits administrator delivering Universal Benefit Account (UBA) technology for Healthcare FSAs, Dependent Care FSAs, HRAs, and ERISA/COBRA compliance.
-
-
-
-- **[Navia Benefit Solutions](https://naviabenefits.com)**  
-
-  Comprehensive employee benefits administrator managing Section 125 cafeteria plans, FSAs, HSAs, HRAs, commuter transit benefits, and custom wellness stipends.
-
-
-
-- **[Chard Snyder](https://chard-snyder.com)**  
-
-  Specialized benefit plan administrator providing Healthcare and Dependent Care FSA administration, debit card substantiation, HRA/HSA accounts, and COBRA services.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Gusto Flexible Spending Accounts (FSA)](https://gusto.com)** | All-in-one HR, payroll, and benefits platform offering integrated Healthcare and Dependent Care FSAs with automatic payroll deductions, employee debit cards, and tax filing sync. | $49/mo + $6/employee/mo (Simple plan; single-state payroll) | No traditional free trial; free account setup & dashboard exploration until first payroll is run | ~$9.3B valuation ($1B+ TTM revenue) |
+| **[HealthEquity](https://healthequity.com)** | Industry-leading consumer-directed benefits custodian and administrator managing Healthcare FSAs, Limited-Purpose FSAs, Dependent Care FSAs, HSAs, and automated substantiation workflows. | $2.50–$3.95/mo per account (individual HSA baseline); $1.95–$2.75/member/mo bundled employer PEPM | No free trial or free tier; guided sales demos only (regulated custodial accounts) | ~$8.2B–$8.4B market cap (~$1.36B–$1.39B TTM revenue) |
+| **[WEX Health](https://wexinc.com)** | Enterprise consumer-directed healthcare and benefits administration cloud powering Healthcare FSAs, Dependent Care FSAs, HSAs, HRAs, COBRA, and commuter accounts for employers and TPAs. | $2.50/mo per account holder (consumer-direct baseline); custom PEPM/PPPM for enterprise | No free trial or free tier; sales-led live demos only | ~$5.7B–$6.2B market cap (~$10.7B EV; ~$2.88B TTM revenue) |
+| **[Forma](https://joinforma.com)** | Flexible employee benefits platform uniting pre-tax Healthcare/Dependent Care FSAs, HSAs, and commuter accounts with customizable post-tax Lifestyle Spending Accounts (LSAs). | Quote-based enterprise PEPM (no public flat tier) | No free trial or free plan; free Benefits Value Assessment / ROI calculator & sales demo | ~$233M valuation (~$10M–$15M est. revenue; ~$57.6M–$85M raised) |
+| **[Benepass](https://getbenepass.com)** | Card-first benefits platform combining pre-tax FSA, HSA, and commuter balances alongside post-tax perks on a single smart Visa card with automated merchant-category (IIAS/MCC) controls. | ~$15,000+/yr median mid-market spend (PEPM + platform fee) | No free trial or freemium tier; scheduled product demo only | ~$74.6M total funding ($40M Series B; $2M+ early rev, doubled) |
+| **[Flores & Associates](https://flores247.com)** | Dedicated Third-Party Administrator (TPA) specializing in Section 125 Flexible Spending Accounts, HRAs, HSAs, COBRA administration, and compliant reimbursement processing. | Quote-based PPPM (per-participant-per-month) | No free trial or free tier; formal plan setup & sales consultation required | ~$53.1M–$53.2M est. annual revenue (PE-backed by The Vistria Group) |
+| **[TASC (Total Administrative Services Corporation)](https://tasconline.com)** | Full-service employee benefits administrator delivering Universal Benefit Account (UBA) technology for Healthcare FSAs, Dependent Care FSAs, HRAs, and ERISA/COBRA compliance. | Base fee + PPPM; small-business compliance packages via TASCshop start at a few hundred $/yr | No traditional free trial; occasional waived setup fees or bundled onboarding promotions | Private TPA (80,000+ employers; billions in annual transactions) |
+| **[Navia Benefit Solutions](https://naviabenefits.com)** | Comprehensive employee benefits administrator managing Section 125 cafeteria plans, FSAs, HSAs, HRAs, commuter transit benefits, and custom wellness stipends. | ~$1,000/yr flat (≤15 participants); ~$600/yr + $6/participant/yr + ~$5.00 PEPM (standard); $2.50–$5.50 PEPM (100+) | No self-service free trial; custom product demos and consultations only | Private PE-backed TPA (TA Associates & Shore Capital Partners) |
+| **[Lively](https://livelyme.com)** | Modern, user-centric FSA, HSA, HRA, and Lifestyle Spending Account platform offering streamlined mobile receipt substantiation, automated payroll sync, and transparent employer reporting. | $0/mo for individual HSAs; per-participant/mo employer pricing for FSAs | $0/mo forever for individual HSA accounts (no maintenance/opening/closing fees); employer FSA via demo | Private VC-backed (exact valuation & revenue undisclosed) |
+| **[Chard Snyder](https://chard-snyder.com)** | Specialized benefit plan administrator providing Healthcare and Dependent Care FSA administration, debit card substantiation, HRA/HSA accounts, and COBRA services. | Quote-based B2B (setup + monthly participant fees) | No free trial or free tier; custom quote & sales consultation required | Private TPA subsidiary (exact valuation & revenue undisclosed) |
 
 
 
